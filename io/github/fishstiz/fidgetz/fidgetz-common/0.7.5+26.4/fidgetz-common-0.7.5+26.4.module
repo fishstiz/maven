@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.fishstiz.fidgetz",
+    "module": "fidgetz-common",
+    "version": "0.7.5+26.4",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "fidgetz-common-0.7.5+26.4.jar",
+          "url": "fidgetz-common-0.7.5+26.4.jar",
+          "size": 439734,
+          "sha512": "119ee76bc53e834420d3e563e9c0c7040d7c342f1f77bc1af5f52ce11c9c5117e5bebd93a15a131f2ba736aef241893eb06689d50e0ffac02c09bb61f77f8647",
+          "sha256": "c6ee5be9e27525ffc8636dd9544b2278894c4c185317d4e6b3b6dfe729f48a63",
+          "sha1": "1268fc7433858aefaf26fca254e6ee7de859c895",
+          "md5": "7970c434439ad07c1ff4df47488f474d"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fidgetz-common-0.7.5+26.4.jar",
+          "url": "fidgetz-common-0.7.5+26.4.jar",
+          "size": 439734,
+          "sha512": "119ee76bc53e834420d3e563e9c0c7040d7c342f1f77bc1af5f52ce11c9c5117e5bebd93a15a131f2ba736aef241893eb06689d50e0ffac02c09bb61f77f8647",
+          "sha256": "c6ee5be9e27525ffc8636dd9544b2278894c4c185317d4e6b3b6dfe729f48a63",
+          "sha1": "1268fc7433858aefaf26fca254e6ee7de859c895",
+          "md5": "7970c434439ad07c1ff4df47488f474d"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fidgetz-common-0.7.5+26.4-sources.jar",
+          "url": "fidgetz-common-0.7.5+26.4-sources.jar",
+          "size": 160353,
+          "sha512": "7fd02c6b68acb28a687d6ee5993f74b74755ac4f6b31ffc64c0c3f33e3659d0ecaf451e0cec04f6dc2a2e4c543f5e7c9d03c01272085636ca9bf32849c471f50",
+          "sha256": "72e21d562aaa0a0eb94ea55e9a7e01f1fcb7718e3ad759a1c80d527dc7513da4",
+          "sha1": "d0a70a534f56b5e454092c65a9049fa2c944c443",
+          "md5": "1007f07c03f5b10502f674fccb012fe1"
+        }
+      ]
+    }
+  ]
+}

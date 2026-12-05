@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.fishstiz.fidgetz",
+    "module": "fidgetz-fabric",
+    "version": "0.7.5+26.4",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "fidgetz-fabric-0.7.5+26.4.jar",
+          "url": "fidgetz-fabric-0.7.5+26.4.jar",
+          "size": 441570,
+          "sha512": "07dd54263755bc2a63001e2768aa6ce5b6499b56a54cbde7f1183badaee54ac557b34fe354033467c760c369bddc01869596f9a8b75c7f071704e7e92b3a1898",
+          "sha256": "67dc69c63efc11090f9d0079c78e3d7e0d090b7decfa8945aebc53f8f09aff23",
+          "sha1": "e4cb61801b4f9dbc72f465623f78790680f538a0",
+          "md5": "5738988ead58af1e2b2a2cb72a792737"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.20.1"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.169.0+26.4"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "fidgetz-fabric-0.7.5+26.4.jar",
+          "url": "fidgetz-fabric-0.7.5+26.4.jar",
+          "size": 441570,
+          "sha512": "07dd54263755bc2a63001e2768aa6ce5b6499b56a54cbde7f1183badaee54ac557b34fe354033467c760c369bddc01869596f9a8b75c7f071704e7e92b3a1898",
+          "sha256": "67dc69c63efc11090f9d0079c78e3d7e0d090b7decfa8945aebc53f8f09aff23",
+          "sha1": "e4cb61801b4f9dbc72f465623f78790680f538a0",
+          "md5": "5738988ead58af1e2b2a2cb72a792737"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fidgetz-fabric-0.7.5+26.4-sources.jar",
+          "url": "fidgetz-fabric-0.7.5+26.4-sources.jar",
+          "size": 161686,
+          "sha512": "2f55f08646a57d5d1b31e388e0821896c2911dc9a8ff268124599efa14e0a541f6e6cbae0087e1c24268ea94d42384a37b204114711d07f42575099fdda4060b",
+          "sha256": "6f0b43db956cd030c396ed64291caee95364f24b586f6847fa458563b3b7591a",
+          "sha1": "ea5c2f60a4c915a2a2e94aae8db25a8099af2cff",
+          "md5": "44de5f3f6511864eecde64106fbc7c9d"
+        }
+      ]
+    }
+  ]
+}
