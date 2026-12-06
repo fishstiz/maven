@@ -1,0 +1,126 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.fishstiz.packed_packs",
+    "module": "packed_packs-fabric",
+    "version": "2.5.0+1.21.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.5.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.fishstiz.packed_packs.api",
+          "module": "packed_packs_api-fabric",
+          "version": {
+            "requires": "2.5.0+1.21.1"
+          }
+        },
+        {
+          "group": "io.github.fishstiz.fidgetz",
+          "module": "fidgetz-fabric",
+          "version": {
+            "requires": "0.7.5+1.21.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "packed_packs-fabric-2.5.0+1.21.1.jar",
+          "url": "packed_packs-fabric-2.5.0+1.21.1.jar",
+          "size": 1020980,
+          "sha512": "a20f51098c5076845a5571a27fce077f7e694f0897913d6480c507ddc2eecec0584811bff8c2869a5a89b2d4cca185bef52b06ea1f3ab5b00275aae49e92c346",
+          "sha256": "dee2e571c49e47810208a95304fc184eeada08723d5271bc58c337fdeadfd849",
+          "sha1": "6b278a39c931cad6433cc25f2e6f269f3abda958",
+          "md5": "8a565064b50505fe03ad22f2c4fbd87f"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.fishstiz.packed_packs.api",
+          "module": "packed_packs_api-fabric",
+          "version": {
+            "requires": "2.5.0+1.21.1"
+          }
+        },
+        {
+          "group": "io.github.fishstiz.fidgetz",
+          "module": "fidgetz-fabric",
+          "version": {
+            "requires": "0.7.5+1.21.1"
+          }
+        },
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.16.10"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.115.1+1.21.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "packed_packs-fabric-2.5.0+1.21.1.jar",
+          "url": "packed_packs-fabric-2.5.0+1.21.1.jar",
+          "size": 1020980,
+          "sha512": "a20f51098c5076845a5571a27fce077f7e694f0897913d6480c507ddc2eecec0584811bff8c2869a5a89b2d4cca185bef52b06ea1f3ab5b00275aae49e92c346",
+          "sha256": "dee2e571c49e47810208a95304fc184eeada08723d5271bc58c337fdeadfd849",
+          "sha1": "6b278a39c931cad6433cc25f2e6f269f3abda958",
+          "md5": "8a565064b50505fe03ad22f2c4fbd87f"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "packed_packs-fabric-2.5.0+1.21.1-sources.jar",
+          "url": "packed_packs-fabric-2.5.0+1.21.1-sources.jar",
+          "size": 212833,
+          "sha512": "3da9895cd97be9a72462284a9472523e3e6e2c84df32e496fdb2bae06370ee2bfd17a21005dd6439741b42e4740e1165807d82cbd1b4ac3bb606df70b7cd10a5",
+          "sha256": "2ae418e4d3d33e9e795748786c8793e23885d3be8c33c6e8e6815654afc28358",
+          "sha1": "8d8416be411939a29a64cd36439e92601c832aba",
+          "md5": "b14f9dde431f2e4d23b980c89c0f100b"
+        }
+      ]
+    }
+  ]
+}

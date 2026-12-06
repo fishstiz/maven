@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.fishstiz.packed_packs.api",
+    "module": "packed_packs_api-neoforge",
+    "version": "2.5.0+1.21.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.5.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "packed_packs_api-neoforge-2.5.0+1.21.1.jar",
+          "url": "packed_packs_api-neoforge-2.5.0+1.21.1.jar",
+          "size": 33491,
+          "sha512": "b920c203c5a3da49ab9692d4c34c34d93f4c10adb6920d188a7efeedd1d001e2d8d3e0179931512a95abb56e63444fc71dbf4d824671c5f8fe82ec5f225bae32",
+          "sha256": "cacf6dcebdc91232a79ce87c982acf773ff79de919fe02f8092d07f8bc6b0617",
+          "sha1": "63593f9149019508ff8de38484c01abad6658e90",
+          "md5": "a629a4e642149c923e40a0b01c482a7a"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "packed_packs_api-neoforge-2.5.0+1.21.1.jar",
+          "url": "packed_packs_api-neoforge-2.5.0+1.21.1.jar",
+          "size": 33491,
+          "sha512": "b920c203c5a3da49ab9692d4c34c34d93f4c10adb6920d188a7efeedd1d001e2d8d3e0179931512a95abb56e63444fc71dbf4d824671c5f8fe82ec5f225bae32",
+          "sha256": "cacf6dcebdc91232a79ce87c982acf773ff79de919fe02f8092d07f8bc6b0617",
+          "sha1": "63593f9149019508ff8de38484c01abad6658e90",
+          "md5": "a629a4e642149c923e40a0b01c482a7a"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "packed_packs_api-neoforge-2.5.0+1.21.1-sources.jar",
+          "url": "packed_packs_api-neoforge-2.5.0+1.21.1-sources.jar",
+          "size": 20531,
+          "sha512": "ae5ecc1f123ef19da91dc6b147b753652ac0653fab953fc962dc972569766abd5d51f564530772322ea5cade5a05ff4ed6fc64ad39b2e1691d617313082db66e",
+          "sha256": "02dfe2fe3cc0e7a38f171f5c298259424af62369944f91399a2f8154baa69edd",
+          "sha1": "981e203660f06dabcc50556a625c07b24dfab6ec",
+          "md5": "f978d2bc10da792e39c61b32af43098e"
+        }
+      ]
+    }
+  ]
+}
