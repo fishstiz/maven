@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.fishstiz.packed_packs.api",
+    "module": "packed_packs_api-common",
+    "version": "2.5.0+26.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "packed_packs_api-common-2.5.0+26.3.jar",
+          "url": "packed_packs_api-common-2.5.0+26.3.jar",
+          "size": 33061,
+          "sha512": "57192752b213bbbeae0c87114714458676e1ad8815760b9f85ec7daf375830a8cee1c03f25f42e8d7b7abff38dabfbe92f59592c0da6dd296e84e7d519b49024",
+          "sha256": "1b5f778590b5354861075256f26f6a193f0d38e73f7570de95a8b11a16def497",
+          "sha1": "5d422c0f1b29dfc770f226e313efbda52f4d3f98",
+          "md5": "4066715767160473d3c9a807933f31cd"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "packed_packs_api-common-2.5.0+26.3.jar",
+          "url": "packed_packs_api-common-2.5.0+26.3.jar",
+          "size": 33061,
+          "sha512": "57192752b213bbbeae0c87114714458676e1ad8815760b9f85ec7daf375830a8cee1c03f25f42e8d7b7abff38dabfbe92f59592c0da6dd296e84e7d519b49024",
+          "sha256": "1b5f778590b5354861075256f26f6a193f0d38e73f7570de95a8b11a16def497",
+          "sha1": "5d422c0f1b29dfc770f226e313efbda52f4d3f98",
+          "md5": "4066715767160473d3c9a807933f31cd"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "packed_packs_api-common-2.5.0+26.3-sources.jar",
+          "url": "packed_packs_api-common-2.5.0+26.3-sources.jar",
+          "size": 20136,
+          "sha512": "a5401b188fee601d219a6f909085f71907358102cd028b0f7a2b8ccb6baf649b9e823bf238857e66c36b0846a5a13c6ba54e4870cd064b87d5fd917b18efe5e9",
+          "sha256": "3cc4ec5774dc6e399a9a2d9a8a44530773a68df4dd4505c83e4f83f70a5b2236",
+          "sha1": "b3585acd71ab64161b49012b52014ed08c5368f8",
+          "md5": "7f44cc3c03a0d46afb95e44ae139c117"
+        }
+      ]
+    }
+  ]
+}
