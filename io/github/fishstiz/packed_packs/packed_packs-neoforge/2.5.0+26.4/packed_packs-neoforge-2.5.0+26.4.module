@@ -1,0 +1,112 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.fishstiz.packed_packs",
+    "module": "packed_packs-neoforge",
+    "version": "2.5.0+26.4",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.fishstiz.packed_packs.api",
+          "module": "packed_packs_api-neoforge",
+          "version": {
+            "requires": "2.5.0+26.4"
+          }
+        },
+        {
+          "group": "io.github.fishstiz.fidgetz",
+          "module": "fidgetz-neoforge",
+          "version": {
+            "requires": "0.7.5+26.4"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "packed_packs-neoforge-2.5.0+26.4.jar",
+          "url": "packed_packs-neoforge-2.5.0+26.4.jar",
+          "size": 990933,
+          "sha512": "c2fa6563bc15293534a3f37d10dc2e1421c0e779f89760c148ee5d091c0485cce3d86ae0185f916b6324af3ebc46409ca6cf9d0ca63844bf58ba4ca435865b1e",
+          "sha256": "f5b91f4f99240daacd8431c949203c164451d0911a9b04ba0596d480b6c7b2b9",
+          "sha1": "d46aeaaf9a7da5068ec8dfdbb6807b317d42176c",
+          "md5": "c1d78e97132e385469f1c0b2c2c66b7f"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.fishstiz.packed_packs.api",
+          "module": "packed_packs_api-neoforge",
+          "version": {
+            "requires": "2.5.0+26.4"
+          }
+        },
+        {
+          "group": "io.github.fishstiz.fidgetz",
+          "module": "fidgetz-neoforge",
+          "version": {
+            "requires": "0.7.5+26.4"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "packed_packs-neoforge-2.5.0+26.4.jar",
+          "url": "packed_packs-neoforge-2.5.0+26.4.jar",
+          "size": 990933,
+          "sha512": "c2fa6563bc15293534a3f37d10dc2e1421c0e779f89760c148ee5d091c0485cce3d86ae0185f916b6324af3ebc46409ca6cf9d0ca63844bf58ba4ca435865b1e",
+          "sha256": "f5b91f4f99240daacd8431c949203c164451d0911a9b04ba0596d480b6c7b2b9",
+          "sha1": "d46aeaaf9a7da5068ec8dfdbb6807b317d42176c",
+          "md5": "c1d78e97132e385469f1c0b2c2c66b7f"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "packed_packs-neoforge-2.5.0+26.4-sources.jar",
+          "url": "packed_packs-neoforge-2.5.0+26.4-sources.jar",
+          "size": 203095,
+          "sha512": "fff491d49492bb8baef7e300b78b03973d9a171ce8157c53d5efcf24517a79bcd3e4ef082f54a630ab9ebb03f8eceab34b497b66639b85ae910726eb909f7d5a",
+          "sha256": "532854dbd9a5fad10c801dca94dc10c6e0fddfb6f08b73e8f49ce6a50d1f04d2",
+          "sha1": "048b8a1978effafa9871cde54fcf45daeab6315d",
+          "md5": "a21d659259c16a1624b9e4e180fe4a0b"
+        }
+      ]
+    }
+  ]
+}
